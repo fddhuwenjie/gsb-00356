@@ -1,0 +1,119 @@
+[data-theme="academic-white"] {
+  --slide-bg: #ffffff;
+  --slide-bg-color: #ffffff;
+  --text-primary: #1a1a2e;
+  --text-secondary: #4a4a68;
+  --text-accent: #2563eb;
+  --heading-color: #0f172a;
+  --link-color: #2563eb;
+  --code-bg: #f1f5f9;
+  --code-text: #1e40af;
+  --border-color: #e2e8f0;
+  --table-border: #cbd5e1;
+  --table-header-bg: #f8fafc;
+  --font-heading: 'Times New Roman', 'Noto Serif SC', serif;
+  --font-body: 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'Courier New', 'Consolas', monospace;
+  --shadow-lg: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --radius-lg: 4px;
+  --radius-md: 2px;
+}
+
+[data-theme="academic-white"] .slide-content {
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  line-height: 1.8;
+}
+
+[data-theme="academic-white"] .slide-content h1,
+[data-theme="academic-white"] .slide-content h2,
+[data-theme="academic-white"] .slide-content h3 {
+  color: var(--heading-color);
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+[data-theme="academic-white"] .slide-content h1 {
+  font-size: 2.75rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+[data-theme="academic-white"] .slide-content h2 {
+  font-size: 2rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+[data-theme="academic-white"] .slide-content h3 {
+  font-size: 1.5rem;
+}
+
+[data-theme="academic-white"] .slide-content p {
+  text-align: justify;
+}
+
+[data-theme="academic-white"] .slide-content a {
+  color: var(--link-color);
+  text-decoration: underline;
+}
+
+[data-theme="academic-white"] .slide-content code {
+  background: var(--code-bg);
+  color: var(--code-text);
+  padding: 0.125rem 0.375rem;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+[data-theme="academic-white"] .slide-content pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+[data-theme="academic-white"] .slide-content pre code {
+  background: transparent;
+  padding: 0;
+  border: none;
+}
+
+[data-theme="academic-white"] .slide-content blockquote {
+  border-left: 4px solid var(--text-accent);
+  padding-left: 1rem;
+  color: var(--text-secondary);
+  background: #f8fafc;
+  padding: 1rem 1.5rem;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+[data-theme="academic-white"] .slide-content table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+[data-theme="academic-white"] .slide-content th,
+[data-theme="academic-white"] .slide-content td {
+  border: 1px solid var(--table-border);
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+[data-theme="academic-white"] .slide-content th {
+  background: var(--table-header-bg);
+  font-weight: 700;
+}
+
+[data-theme="academic-white"] .slide-content ul,
+[data-theme="academic-white"] .slide-content ol {
+  padding-left: 1.5rem;
+}
+
+[data-theme="academic-white"] .slide-content li {
+  margin: 0.5rem 0;
+}
